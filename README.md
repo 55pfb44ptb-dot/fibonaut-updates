@@ -1,2 +1,3 @@
-# fibonaut-updates
-Verschlüsselte Update-Pakete für Fibonaut – Inhalt nur mit der App lesbar
+# Fibonaut – Update-Kanal
+
+Enthält nur verschlüsselte Update-Pakete für die Fibonaut-App. Ohne den Schlüssel der App ist der Inhalt nicht lesbar.
